@@ -1,6 +1,5 @@
 # VisionAssist
 An accessibility- focused assistive navigation application designed to support visually impaired people through voice guidance and movement assistance
-# VisionAssist
 
 ## Project Overview
 VisionAssist is a proposed mobile application to help people
